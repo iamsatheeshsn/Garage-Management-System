@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-sans: "Manrope", "Segoe UI", sans-serif;
+  --color-ink: #121a1f;
+  --color-ink-muted: #5c6b75;
+  --color-navy: #163038;
+  --color-navy-soft: #1e404c;
+  --color-panel: #ffffff;
+  --color-surface: #eef2f4;
+  --color-line: #d4dce0;
+  --color-brand: #c45c26;
+  --color-brand-deep: #a3481c;
+  --color-accent: #3d5a6c;
+  --color-steel: #3d5a6c;
+  --color-ok: #1f7a4d;
+  --color-warn: #b45309;
+  --color-danger: #b91c1c;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-surface);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .surface-mesh {
+    background-color: #eef2f4;
+    background-image:
+      radial-gradient(ellipse 80% 55% at 8% -10%, rgba(196, 92, 38, 0.12), transparent 55%),
+      radial-gradient(ellipse 60% 45% at 100% 0%, rgba(61, 90, 108, 0.14), transparent 50%),
+      linear-gradient(180deg, #f4f6f8 0%, #e8eef1 100%);
+  }
+
+  .garage-mesh {
+    background-color: #163038;
+    background-image:
+      linear-gradient(135deg, rgba(196, 92, 38, 0.22) 0%, transparent 42%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, transparent 40%),
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 47px,
+        rgba(255, 255, 255, 0.03) 47px,
+        rgba(255, 255, 255, 0.03) 48px
+      ),
+      radial-gradient(ellipse 70% 50% at 70% 80%, rgba(0, 0, 0, 0.35), transparent 70%);
+  }
+
+  .login-panel {
+    box-shadow:
+      0 1px 0 rgba(18, 26, 31, 0.04),
+      0 24px 48px -24px rgba(18, 26, 31, 0.35);
+  }
+
+  /* Fixed garage photo backdrop (content column) */
+  .garage-workspace-bg {
+    background-color: #1a2a30;
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .garage-workspace-bg[data-bg="1"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-1.jpg");
+  }
+  .garage-workspace-bg[data-bg="2"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-2.jpg");
+  }
+  .garage-workspace-bg[data-bg="3"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-3.jpg");
+  }
+  .garage-workspace-bg[data-bg="4"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-4.jpg");
+  }
+  .garage-workspace-bg[data-bg="5"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-5.jpg");
+  }
+  .garage-workspace-bg[data-bg="6"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-6.jpg");
+  }
+  .garage-workspace-bg[data-bg="1b"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-1b.jpg");
+  }
+  .garage-workspace-bg[data-bg="1c"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-1c.jpg");
+  }
+  .garage-workspace-bg[data-bg="2b"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.72) 0%, rgba(238, 242, 244, 0.62) 45%, rgba(238, 242, 244, 0.78) 100%),
+      url("/images/garage-2b.jpg");
+  }
+
+  /* Frosted panels so photos show through (main content only; leave modals opaque) */
+  .workspace-glass main :is(.bg-panel),
+  .workspace-glass main [class*="bg-panel"] {
+    background-color: rgb(255 255 255 / 0.78) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .workspace-glass main :is(.bg-surface),
+  .workspace-glass main [class*="bg-surface/"] {
+    background-color: rgb(238 242 244 / 0.55) !important;
+  }
+
+  .workspace-glass header.sticky {
+    background-color: rgb(255 255 255 / 0.7) !important;
+  }
+
+  .login-photo-bg {
+    background-color: #163038;
+    background-image:
+      linear-gradient(105deg, rgba(22, 48, 56, 0.82) 0%, rgba(22, 48, 56, 0.55) 50%, rgba(22, 48, 56, 0.35) 100%),
+      url("/images/garage-2.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .garage-workspace-bg {
+      background-attachment: scroll;
+    }
+  }
+}

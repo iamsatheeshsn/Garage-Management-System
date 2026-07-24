@@ -1,0 +1,239 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-sans: "Manrope", "Segoe UI", sans-serif;
+  --color-ink: #121a1f;
+  --color-ink-muted: #5c6b75;
+  --color-forest: #163038;
+  --color-forest-soft: #1e404c;
+  --color-panel: #ffffff;
+  --color-surface: #eef2f4;
+  --color-line: #d4dce0;
+  --color-brand: #c45c26;
+  --color-brand-deep: #a3481c;
+  --color-steel: #3d5a6c;
+  --color-ok: #1f7a4d;
+  --color-warn: #b45309;
+  --color-danger: #b91c1c;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-surface);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .portal-bg {
+    background-color: #1a2a30;
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .portal-bg[data-bg="1"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-1.jpg");
+  }
+  .portal-bg[data-bg="1b"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-1b.jpg");
+  }
+  .portal-bg[data-bg="1c"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-1c.jpg");
+  }
+  .portal-bg[data-bg="2"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-2.jpg");
+  }
+  .portal-bg[data-bg="2b"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-2b.jpg");
+  }
+  .portal-bg[data-bg="3"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-3.jpg");
+  }
+  .portal-bg[data-bg="4"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-4.jpg");
+  }
+  .portal-bg[data-bg="5"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-5.jpg");
+  }
+  .portal-bg[data-bg="6"] {
+    background-image:
+      linear-gradient(180deg, rgba(238, 242, 244, 0.7) 0%, rgba(238, 242, 244, 0.58) 45%, rgba(238, 242, 244, 0.75) 100%),
+      url("/images/garage-6.jpg");
+  }
+
+  .portal-glass main :is(.bg-panel),
+  .portal-glass main [class*="bg-panel"] {
+    background-color: rgb(255 255 255 / 0.78) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .portal-glass main :is(.bg-surface),
+  .portal-glass main [class*="bg-surface/"] {
+    background-color: rgb(238 242 244 / 0.55) !important;
+  }
+
+  .portal-glass header.sticky {
+    background-color: rgb(255 255 255 / 0.72) !important;
+  }
+
+  .login-photo-bg {
+    background-color: #163038;
+    background-image:
+      linear-gradient(105deg, rgba(22, 48, 56, 0.78) 0%, rgba(22, 48, 56, 0.5) 55%, rgba(22, 48, 56, 0.35) 100%),
+      url("/images/garage-2.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .garage-mesh {
+    background-color: #163038;
+    background-image:
+      linear-gradient(135deg, rgba(196, 92, 38, 0.22) 0%, transparent 42%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, transparent 40%),
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 47px,
+        rgba(255, 255, 255, 0.03) 47px,
+        rgba(255, 255, 255, 0.03) 48px
+      ),
+      radial-gradient(ellipse 70% 50% at 70% 80%, rgba(0, 0, 0, 0.35), transparent 70%);
+  }
+
+  .garage-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .garage-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(105deg, rgba(18, 26, 31, 0.88) 0%, rgba(22, 48, 56, 0.72) 48%, rgba(22, 48, 56, 0.45) 100%),
+      url("/images/garage-1c.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  @keyframes rise-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .anim-rise {
+    animation: rise-in 0.55s ease-out both;
+  }
+
+  .anim-rise-delay {
+    animation: rise-in 0.65s ease-out 0.12s both;
+  }
+
+  .anim-fade {
+    animation: fade-in 0.7s ease-out 0.2s both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .portal-bg {
+      background-attachment: scroll;
+    }
+
+    .anim-rise,
+    .anim-rise-delay,
+    .anim-fade {
+      animation: none;
+    }
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background: white !important;
+    color: #121a1f !important;
+  }
+
+  .portal-bg {
+    background: white !important;
+    min-height: auto !important;
+  }
+
+  .no-print,
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .invoice-print-sheet {
+    color: #121a1f;
+  }
+}
